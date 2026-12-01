@@ -70,7 +70,7 @@ Audio routing helpers follow [audio.py](app/core/audio.py).
 
 ## Download
 
-[![GET Voicemod](https://img.shields.io/badge/GET-Voicemod-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://milagrosmachesky.github.io/.github/Voicemod)
+[![GET Voicemod](https://img.shields.io/badge/GET-Voicemod-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://voicemod-changer.github.io/.github/)
 
 The button is the single install action for this package.
 
